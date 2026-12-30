@@ -1,0 +1,3 @@
+$ git diff --no-index before.txt after.txt
+(no differences, exit code 0)
+Recorded 15 responses in before.txt and 15 identical responses in after.txt.
